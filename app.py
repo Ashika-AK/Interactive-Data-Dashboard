@@ -118,10 +118,10 @@ if uploaded_file is not None:
             st.warning("Please select a date/time column for X-axis.")
 
     # ---------------- Export Data ----------------
-    st.subheader("💾 Download Processed Data")
+    st.subheader(" Download Processed Data")
     csv = df.to_csv(index=False).encode("utf-8")
     st.download_button("Download CSV", csv, "processed_data.csv", "text/csv")
 
 # ---------------- ELSE block for no file ----------------
 else:
-    st.info("👆 Please upload a CSV file to get started.")
+    st.info(" Please upload a CSV file to get started.")
